@@ -1,0 +1,59 @@
+# MAE (Masked Autoencoder) Configuration
+
+project:
+  name: "ssl-rod-comparison"
+  run_name: "mae-vitbase"
+  seed: 42
+  output_dir: "results"
+  checkpoint_dir: "checkpoints/mae"
+
+data:
+  root: "data/ROD"
+  yaml_path: "data/ROD/data.yaml"
+  img_size: 224
+  num_workers: 8
+  pin_memory: true
+  dataset_mode: "whole"
+  box_padding: 0.10
+
+model:
+  name: "mae"
+  # Encoder: ViT-Base/16
+  patch_size: 16
+  encoder_embed_dim: 768
+  encoder_depth: 12
+  encoder_num_heads: 12
+  # Decoder: shallow ViT
+  decoder_embed_dim: 512
+  decoder_depth: 8
+  decoder_num_heads: 16
+  # Masking
+  mask_ratio: 0.75
+  mask_strategy: "random"             # "random" | "bbox_guided"
+
+augmentation:
+  crop_size: 224
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+loss:
+  normalize_targets: true             # per-patch mean/std normalization
+
+training:
+  epochs: 400
+  batch_size: 64
+  optimizer: "adamw"
+  lr: 1.5e-4
+  weight_decay: 0.05
+  scheduler: "cosine"
+  warmup_epochs: 40
+  save_every: 20
+  mixed_precision: true
+  multi_gpu: false
+  ddp: false
+
+logging:
+  wandb: true
+  log_every: 10
+  num_reconstruction_samples: 8      # images in reconstruction grid
+  log_reconstruction_grid: true

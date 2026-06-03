@@ -1,0 +1,67 @@
+# SimCLR Configuration
+# All hyperparameters centralized here — no hardcoded values in code
+
+project:
+  name: "ssl-rod-comparison"
+  run_name: "simclr-resnet50"
+  seed: 42
+  output_dir: "results"
+  checkpoint_dir: "checkpoints/simclr"
+
+data:
+  root: "data/ROD"                    # path to dataset root
+  yaml_path: "data/ROD/data.yaml"     # YOLO data.yaml
+  img_size: 224
+  num_workers: 8
+  pin_memory: true
+  dataset_mode: "whole"               # "whole" | "cropped"
+  box_padding: 0.10                   # 10% padding for cropped mode
+
+model:
+  name: "simclr"
+  backbone: "resnet50"
+  pretrained: false
+  encoder_dim: 2048
+  projection_hidden_dim: 512
+  projection_out_dim: 128
+  proj_head_depth: 2                  # number of linear layers in projection head
+
+augmentation:
+  crop_size: 224
+  crop_scale_min: 0.5
+  crop_scale_max: 1.0
+  hflip_prob: 0.5
+  jitter_prob: 0.8
+  jitter_brightness: 0.4
+  jitter_contrast: 0.4
+  jitter_saturation: 0.4
+  jitter_hue: 0.1
+  grayscale_prob: 0.2
+  blur_prob: 0.5
+  blur_kernel_size: 23
+  blur_sigma_min: 0.1
+  blur_sigma_max: 2.0
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+loss:
+  temperature: 0.07
+
+training:
+  epochs: 200
+  batch_size: 16
+  grad_accumulation_steps: 16         # Set for 6GB VRAM GPUs
+  optimizer: "adamw"
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  scheduler: "cosine"
+  warmup_epochs: 10
+  save_every: 20
+  mixed_precision: true
+  multi_gpu: false                    # set true to enable DataParallel
+  ddp: false
+
+logging:
+  wandb: true
+  log_every: 10                       # epochs between metric logs
+  log_alignment_uniformity: true

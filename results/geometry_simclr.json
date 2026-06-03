@@ -1,0 +1,10 @@
+{
+  "model_type": "simclr",
+  "checkpoint": "checkpoints/simclr/epoch_0200.pt",
+  "uniformity": -0.2246498316526413,
+  "participation_ratio": 16.169382095336914,
+  "dead_dimensions": 0,
+  "alignment": 0.9799779653549194,
+  "n_features": 3511,
+  "feature_dim": 2048
+}

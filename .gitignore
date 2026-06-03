@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Checkpoints and huge data
+checkpoints/
+data/ROD/
+wandb/
+
+# Large result files
+*.npy
+*.pt
+results/embeddings/

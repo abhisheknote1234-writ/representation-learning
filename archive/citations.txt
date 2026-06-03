@@ -1,0 +1,97 @@
+[1] Test, "People dataset," https://universe.roboflow.com/test-yinss/people-s773n, Jun. 2024, visited on 2025-12-30.
+
+[2] N. Hasan, "Stair detection project dataset," https://universe.roboflow.com/nahid-hasan-ong0f/stair-detection-project, Jul. 2024, visited on 2025-12-30.
+
+[3] Zlata, "Tree classification dataset," https://universe.roboflow.com/zlata-ccrmf/tree-classification-qbhpo, Jun. 2024, visited on 2025-12-30.
+
+[4] Y. Project, "Road users detection dataset," https://universe.roboflow.com/yolo-project-4om8f/road-users-detection-a2kmr, Jan. 2024, visited on 2025-12-30.
+
+[5] Titulacin, "Person detection dataset," https://universe.roboflow.com/titulacin/person-detection-9a6mk, Dec. 2022, visited on 2025-12-30.
+
+[6] T. tensorflow, "Minor_dataset dataset," https://universe.roboflow.com/test-tensorflow/minor_dataset-al08q, Oct. 2024, visited on 2025-12-30.
+
+[7] Custom Object Detection, "Dynamic object detection dataset," https://universe.roboflow.com/custom-object-detection-9wvfy/dynamic-object-detection-yioue, Sep. 2023, visited on 2025-12-30.
+
+[8] Madhu, "Bin dataset," https://universe.roboflow.com/madhu-3e26l/bin-koznr, Apr. 2023, visited on 2025-12-30.
+
+[9] datasets, "lab1lab1 dataset," https://universe.roboflow.com/datasets-bcj4x/lab1lab1, Mar. 2024, visited on 2025-12-30.
+
+[10] . 432, "Human dataset," https://universe.roboflow.com/234-432-om4di/human-3uzai, Dec. 2023, visited on 2025-12-30.
+
+[11] N. Workspace, "Tree detect dataset," https://universe.roboflow.com/new-workspace-bpw4i/tree-detect-xmqaa, Feb. 2022, visited on 2025-12-30.
+
+[12] koki, "Crosswalk dataset," https://universe.roboflow.com/koki-jnzs9/crosswalk-yyiit, Sep. 2024, visited on 2025-12-30.
+
+[13] AML, "AML Homework 1 dataset," https://universe.roboflow.com/aml-n0koc/aml-homework-1, Aug. 2023, visited on 2025-12-30.
+
+[14] myprojects, "Pothole detection 2 dataset," https://universe.roboflow.com/myprojects-gpid1/pothole-detection-2-wdvk0-hk1rk, Sep. 2024, visited on 2025-12-30.
+
+[15] G. Rails, "Road safety AI — guard rails dataset," https://universe.roboflow.com/guard-rails/road-safety-ai-guard-rails, Dec. 2024, visited on 2025-12-30.
+
+[16] YOLOv5, "Bicycle training data dataset," https://universe.roboflow.com/yolov5-sbzvs/bicycle-training-data, Aug. 2022, visited on 2025-12-30.
+
+[17] FaisalDataConverter, "Yolo-dataset dataset," https://universe.roboflow.com/faisaldataconverter/yolo-dataset-m1jrw, Aug. 2022, visited on 2025-12-30.
+
+[18] D. Armanta, "bike_detection dataset," https://universe.roboflow.com/deo-armanta-aedas/bike_detection-0rlsj, Jul. 2022, visited on 2025-12-30.
+
+[19] data, "dataadd dataset," https://universe.roboflow.com/data-ksqzc/dataadd-bkykc, Aug. 2024, visited on 2025-12-30.
+
+[20] FF, "Car 2 dataset," https://universe.roboflow.com/ff-j3qir/car-2-xdhdl, Nov. 2022, visited on 2025-12-30.
+
+[21] object detection, "Object detection dataset," https://universe.roboflow.com/object-detection-jlzuw/object-detection-gkkwo, Apr. 2023, visited on 2025-12-30.
+
+[22] YOLOv8, "Bicycle dataset," https://universe.roboflow.com/yolov8-druip/bicycle-zrn08, Apr. 2024, visited on 2025-12-30.
+
+[23] sipo, "Iranian vehicle dataset," https://universe.roboflow.com/sipo/iranian-vehicle-cjfc5, Aug. 2022, visited on 2025-12-30.
+
+[24] A. Haikal, "Car and motorcycle detection with Kaggle dataset," https://universe.roboflow.com/aliff-haikal-ssf6d/car-and-motorcycle-detection-with-kaggle-dataset, Jun. 2022, visited on 2025-12-30.
+
+[25] Bulat, "Signs dataset," https://universe.roboflow.com/bulat-4geza/signs-sqcaz, Dec. 2023, visited on 2025-12-30.
+
+[26] labaml, "Bench detector dataset," https://universe.roboflow.com/labaml/bench-detector, Aug. 2023, visited on 2025-12-30.
+
+[27] trongld, "Highway guardrail detection dataset," https://universe.roboflow.com/trongld/highway-guardrail-detection-qy8am, Nov. 2024, visited on 2025-12-30.
+
+[28] IIHS, "latest dataset," https://universe.roboflow.com/iihs/latest-yzedf, Mar. 2024, visited on 2025-12-30.
+
+[29] Road Signs for Lab, "lab1lab1 dataset," https://universe.roboflow.com/road-signs-for-lab/lab1lab1, visited on 2025-12-30.
+
+[30] stair, "Stair-in-school dataset," https://universe.roboflow.com/stair/stair-in-school, Apr. 2023, visited on 2025-12-30.
+
+[31] velovole, "Bicycle Detection dataset," https://universe.roboflow.com/velovole/bicycle-detection-gyumg, Nov. 2024, visited on 2025-12-30.
+
+[32] Ariyan's Workspace, "Bike Rack Dataset," https://universe.roboflow.com/ariyans-workspace-bwwhm/bike-rack-dataset, May 2026, visited on 2025-12-30.
+
+[33] test, "BIKE dataset," https://universe.roboflow.com/test-lpv43/bike-nx2tl, Apr. 2024, visited on 2025-12-30.
+
+[34] Assistive Devices, "Chair Detection dataset," https://universe.roboflow.com/assistive-devices/chair-detection-y06j5, Nov. 2024, visited on 2025-12-30.
+
+[35] Ariyan's Workspace, "Dustbin Dataset," https://universe.roboflow.com/ariyans-workspace-bwwhm/dustbin-dataset-jktdg, Apr. 2026, visited on 2025-12-30.
+
+[36] Project, "My First Project (Plant Pot) dataset," https://universe.roboflow.com/project-spgwf/my-first-project-147wp, Apr. 2025, visited on 2025-12-30.
+
+[37] L. P. Salcedo, "Traffic Cones dataset," https://universe.roboflow.com/20242ndsem-leah-paula-salcedo-3c/traffic-cones-l8mir, Mar. 2024, visited on 2025-12-30.
+
+[38] yolo, "Yolo Truck dataset," https://universe.roboflow.com/yolo-d3ogg/yolo-truck-mfz12, Dec. 2022, visited on 2025-12-30.
+
+[39] A. Zandi, "Bench detector dataset," https://universe.roboflow.com/abtinzandi/bench-detector-7pbvc, Apr. 2026, visited on 2025-12-30.
+
+[40] A. Zandi, "Bus detection dataset," https://universe.roboflow.com/abtinzandi/bus-detection-ui3e8, Apr. 2026, visited on 2025-12-30.
+
+[41] A. Zandi, "Electrical box dataset," https://universe.roboflow.com/abtinzandi/electrical-box-mkanz, Apr. 2026, visited on 2025-12-30.
+
+[42] A. Zandi, "Fire hydrant dataset," https://universe.roboflow.com/abtinzandi/fire-hydrant-pglp2, Apr. 2026, visited on 2025-12-30.
+
+[43] A. Zandi, "Guard rail dataset," https://universe.roboflow.com/abtinzandi/gaurd-rail-dataset, Apr. 2026, visited on 2025-12-30.
+
+[44] A. Zandi, "Manhole dataset," https://universe.roboflow.com/abtinzandi/manhole-q6kt1, May 2026, visited on 2025-12-30.
+
+[45] A. Zandi, "Pole detection dataset," https://universe.roboflow.com/abtinzandi/pole-detection-fuztm, Apr. 2026, visited on 2025-12-30.
+
+[46] A. Zandi, "Pots dataset," https://universe.roboflow.com/abtinzandi/pots-wyoe1, Apr. 2026, visited on 2025-12-30.
+
+[47] A. Zandi, "Stairs detection dataset," https://universe.roboflow.com/abtinzandi/stairs-detection-ckh2t, Apr. 2026, visited on 2025-12-30.
+
+[48] A. Zandi, "Traffic-barrel dataset," https://universe.roboflow.com/abtinzandi/traffic-barrel-daset, Apr. 2026, visited on 2025-12-30.
+
+[49] A. Zandi, "Traffic cone dataset," https://universe.roboflow.com/abtin-zandi-fsruj/traffic-cone-cg3c7, May 2026, visited on 2025-12-30.

@@ -1,0 +1,79 @@
+# HybridSSL Configuration — ViT-Small shared encoder with SimCLR + MAE heads
+
+project:
+  name: "ssl-rod-comparison"
+  run_name: "hybrid-vits"
+  seed: 42
+  output_dir: "results"
+  checkpoint_dir: "checkpoints/hybrid"
+
+data:
+  root: "data/ROD"
+  yaml_path: "data/ROD/data.yaml"
+  img_size: 224
+  num_workers: 8
+  pin_memory: true
+  dataset_mode: "whole"
+  box_padding: 0.10
+
+model:
+  name: "hybrid"
+  # Shared encoder: ViT-Small
+  patch_size: 16
+  encoder_embed_dim: 384
+  encoder_depth: 12
+  encoder_num_heads: 6
+  # SimCLR head
+  projection_hidden_dim: 256
+  projection_out_dim: 128
+  # MAE decoder
+  decoder_embed_dim: 256
+  decoder_depth: 4
+  decoder_num_heads: 8
+  # Masking
+  mask_ratio: 0.75
+  mask_strategy: "random"
+  # Loss weighting
+  lambda_reconstruction: 0.5         # L = (1-λ)*L_contrastive + λ*L_reconstruction
+
+augmentation:
+  crop_size: 224
+  crop_scale_min: 0.5
+  crop_scale_max: 1.0
+  hflip_prob: 0.5
+  jitter_prob: 0.8
+  jitter_brightness: 0.4
+  jitter_contrast: 0.4
+  jitter_saturation: 0.4
+  jitter_hue: 0.1
+  grayscale_prob: 0.2
+  blur_prob: 0.5
+  blur_kernel_size: 23
+  blur_sigma_min: 0.1
+  blur_sigma_max: 2.0
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+loss:
+  temperature: 0.07
+  normalize_targets: true
+
+training:
+  epochs: 200
+  batch_size: 64
+  optimizer: "adamw"
+  lr: 1.5e-4
+  weight_decay: 0.05
+  scheduler: "cosine"
+  warmup_epochs: 20
+  save_every: 20
+  mixed_precision: true
+  multi_gpu: false
+  ddp: false
+
+# Lambda sweep for hybrid objective experiment
+lambda_sweep: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+logging:
+  wandb: true
+  log_every: 10

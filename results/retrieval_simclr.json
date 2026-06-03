@@ -1,0 +1,36 @@
+{
+  "model_type": "simclr",
+  "checkpoint": "checkpoints/simclr/epoch_0200.pt",
+  "overall": {
+    "Recall@1": 0.8183497536945813,
+    "Recall@5": 0.9088669950738916,
+    "Recall@10": 0.9390394088669951,
+    "mAP": 0.2473457724051149
+  },
+  "rare_classes": {
+    "Bicycle Rack": {
+      "Recall@1": 0.9230769230769231,
+      "Recall@5": 0.9230769230769231,
+      "Recall@10": 1.0,
+      "mAP": 0.07018710806667267
+    },
+    "Fire Hydrant": {
+      "Recall@1": 0.96,
+      "Recall@5": 0.96,
+      "Recall@10": 0.96,
+      "mAP": 0.2042689228220577
+    },
+    "Stairs": {
+      "Recall@1": 0.8881578947368421,
+      "Recall@5": 0.9473684210526315,
+      "Recall@10": 0.9473684210526315,
+      "mAP": 0.16430074700745737
+    },
+    "Traffic Barrel": {
+      "Recall@1": 1.0,
+      "Recall@5": 1.0,
+      "Recall@10": 1.0,
+      "mAP": 0.7633817692895911
+    }
+  }
+}

@@ -1,0 +1,70 @@
+# Evaluation Configuration — used by all eval/ scripts
+
+project:
+  name: "ssl-rod-comparison"
+  seed: 42
+  output_dir: "results"
+
+data:
+  root: "data/ROD"
+  yaml_path: "data/ROD/data.yaml"
+  img_size: 224
+  num_workers: 8
+  pin_memory: true
+  dataset_mode: "whole"
+  box_padding: 0.10
+
+# Paths set via CLI --checkpoint; these are defaults
+checkpoint:
+  simclr: "checkpoints/simclr/best.pt"
+  mae: "checkpoints/mae/best.pt"
+  hybrid: "checkpoints/hybrid/best.pt"
+
+# Embeddings cache (pre-extracted .npy files)
+embeddings:
+  simclr_train: "results/embeddings/simclr_train.npy"
+  simclr_val: "results/embeddings/simclr_val.npy"
+  simclr_test: "results/embeddings/simclr_test.npy"
+  mae_train: "results/embeddings/mae_train.npy"
+  mae_val: "results/embeddings/mae_val.npy"
+  mae_test: "results/embeddings/mae_test.npy"
+
+linear_probe:
+  max_iter: 1000
+  C: 1.0
+  label_fractions: [0.01, 0.05, 0.10, 1.0]
+
+knn:
+  k_values: [5, 20, 50]
+  metric: "cosine"
+
+clustering:
+  n_clusters: 25                      # matches number of classes
+  n_init: 10
+  max_iter: 300
+
+retrieval:
+  index_type: "IndexFlatIP"           # FAISS inner product (cosine after L2 norm)
+  recall_at_k: [1, 5, 10]
+  rare_classes:
+    - "Bicycle Rack"
+    - "Fire Hydrant"
+    - "Stairs"
+    - "Traffic Barrel"
+
+geometry:
+  alignment_n_pairs: 2048
+  uniformity_sigma: 0.5
+  dead_dim_threshold: 0.01
+
+layer_probe:
+  vit_layers: [3, 6, 9, 12]          # MAE only
+  max_iter: 500
+
+semi_supervised:
+  label_fractions: [0.01, 0.05, 0.10, 1.0]
+  supervised_baseline: true
+
+logging:
+  wandb: true
+  save_metrics_json: "results/metrics.json"

@@ -1,0 +1,9 @@
+{
+  "model_type": "simclr",
+  "checkpoint": "checkpoints/simclr/epoch_0200.pt",
+  "knn": {
+    "5": 0.7734285714285715,
+    "20": 0.7571428571428571,
+    "50": 0.7337142857142858
+  }
+}
