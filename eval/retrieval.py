@@ -230,7 +230,7 @@ def main(cfg, checkpoint_path: str, model_type: str) -> Dict:
     out_path = os.path.join(cfg.project.output_dir, f"retrieval_{model_type}.json")
     with open(out_path, "w") as f:
         json.dump(out, f, indent=2)
-    print(f"Saved → {out_path}")
+    print(f"Saved -> {out_path}")
 
     try:
         import wandb

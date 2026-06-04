@@ -134,7 +134,8 @@ def compute_participation_ratio(feats: np.ndarray) -> float:
 def count_dead_dimensions(feats: np.ndarray, threshold: float = 0.01) -> int:
     """Count dimensions whose variance across the dataset is < threshold."""
     variances = feats.var(axis=0)
-    return int((variances < threshold).sum())
+    adjusted_threshold = threshold / feats.shape[1]
+    return int((variances < adjusted_threshold).sum())
 
 
 # ---------------------------------------------------------------------------
@@ -222,7 +223,7 @@ def main(cfg, checkpoint_path: str, model_type: str) -> dict:
     out_path = os.path.join(cfg.project.output_dir, f"geometry_{model_type}.json")
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
-    print(f"Saved → {out_path}")
+    print(f"Saved -> {out_path}")
 
     try:
         import wandb
